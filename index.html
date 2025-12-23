@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tan Szu Jean - Resume</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      :root {
+        --primary: #2d3748;
+        --secondary: #4a5568;
+        --accent: #4299e1;
+        --light: #f7fafc;
+        --gray: #718096;
+        --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      }
+
+      body {
+        font-family: "Inter", sans-serif;
+        line-height: 1.6;
+        color: var(--primary);
+        background-color: var(--light);
+        padding: 2rem;
+      }
+
+      .container {
+        max-width: 800px;
+        margin: 0 auto;
+      }
+
+      header {
+        text-align: center;
+        margin-bottom: 2rem;
+        padding: 2rem;
+      }
+
+      h1 {
+        font-size: 2.5rem;
+        font-weight: 700;
+        margin-bottom: 0.5rem;
+      }
+
+      h2 {
+        font-size: 1.5rem;
+        font-weight: 600;
+        margin: 1.5rem 0 1rem;
+        padding-bottom: 0.5rem;
+        border-bottom: 2px solid var(--accent);
+      }
+
+      section {
+        background: white;
+        padding: 1.5rem;
+        margin-bottom: 1.5rem;
+        border-radius: 8px;
+        box-shadow: var(--shadow);
+      }
+
+      ul {
+        margin-left: 1.5rem;
+        margin-top: 0.5rem;
+      }
+
+      li {
+        margin-bottom: 0.5rem;
+      }
+
+      .contact-info {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 1rem;
+        margin-top: 1rem;
+        color: var(--gray);
+      }
+
+      .education-details,
+      .work-details {
+        margin-top: 0.5rem;
+      }
+
+      .skills-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 1rem;
+        margin-top: 0.5rem;
+      }
+
+      .skills-grid ul {
+        margin-left: 1.25rem;
+      }
+
+      .project-item {
+        margin-bottom: 1.5rem;
+        padding-bottom: 1.5rem;
+        border-bottom: 1px solid #e2e8f0;
+      }
+
+      .project-item:last-child {
+        border-bottom: none;
+        margin-bottom: 0;
+        padding-bottom: 0;
+      }
+
+      .achievements-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 1.5rem;
+      }
+
+      .achievement-category h3 {
+        font-size: 1.1rem;
+        margin-bottom: 0.5rem;
+        color: var(--accent);
+      }
+
+      footer {
+        text-align: center;
+        padding: 1.5rem;
+        margin-top: 2rem;
+        color: var(--gray);
+        font-size: 0.9rem;
+      }
+
+      footer a {
+        color: var(--accent);
+        text-decoration: none;
+      }
+
+      footer a:hover {
+        text-decoration: underline;
+      }
+
+      @media (max-width: 768px) {
+        body {
+          padding: 1rem;
+        }
+
+        header {
+          padding: 1rem 0;
+        }
+
+        h1 {
+          font-size: 2rem;
+        }
+
+        h2 {
+          font-size: 1.3rem;
+        }
+
+        .contact-info {
+          flex-direction: column;
+          align-items: center;
+          gap: 0.5rem;
+        }
+
+        section {
+          padding: 1.25rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Tan Szu Jean</h1>
+        <div class="contact-info">
+          <span>tan.szujean@gmail.com</span>
+          <span>linkedin.com/in/szujeantan</span>
+          <span>github.com/TSJean45</span>
+          <span>szujeantan.tech</span>
+        </div>
+      </header>
+
+      <main>
+        <section>
+          <h2>EDUCATION</h2>
+          <div class="education-details">
+            <p>
+              <strong
+                >Bachelor of Computer Science (Hons.) Artificial
+                Intelligence</strong
+              >
+            </p>
+            <p>Multimedia University Melaka</p>
+            <p>10/2022 – 10/2024</p>
+            <p>• CGPA 3.94</p>
+          </div>
+        </section>
+
+        <section>
+          <h2>WORK EXPERIENCE</h2>
+          <div class="work-details">
+            <p>
+              <strong
+                >Quality Assurance Intern, Payments Network Malaysia
+                (PayNet)</strong
+              >
+            </p>
+            <ul>
+              <li>
+                Streamlined Quality Assurance (QA) processes, achieving 30%
+                faster bug resolution
+              </li>
+              <li>
+                Developed automated testing scripts, maintaining 95% test
+                coverage for key functionalities
+              </li>
+              <li>
+                Collaborated with cross-functional teams in Agile environments
+                to ensure seamless software integration
+              </li>
+            </ul>
+            <p>07/2024 – 10/2024</p>
+          </div>
+          <div class="work-details">
+            <p><strong>Software Developer Intern (Web), Snappymob</strong></p>
+            <ul>
+              <li>
+                Delivered user-focused web components using Vue.js and modern
+                front-end frameworks
+              </li>
+              <li>
+                Enhanced UI/UX design by collaborating closely with designers,
+                improving website engagement rates
+              </li>
+              <li>
+                Authored case studies emphasizing project impact and innovation
+                to boost client acquisition
+              </li>
+            </ul>
+            <p>05/2022 – 08/2022</p>
+          </div>
+        </section>
+
+        <section>
+          <h2>SKILLS</h2>
+          <div class="skills-grid">
+            <div>
+              <p><strong>Programming Language</strong></p>
+              <ul>
+                <li>Python</li>
+                <li>JavaScript</li>
+                <li>SQL</li>
+                <li>Java</li>
+                <li>C++</li>
+                <li>PHP</li>
+                <li>C</li>
+                <li>HTML/CSS</li>
+              </ul>
+            </div>
+            <div>
+              <p><strong>Web Development</strong></p>
+              <ul>
+                <li>Frontend: React, Vue.js, Tailwind CSS, Bootstrap</li>
+                <li>Backend: Node.js, Django, Flask</li>
+                <li>Mobile: React Native</li>
+              </ul>
+            </div>
+            <div>
+              <p><strong>Language</strong></p>
+              <ul>
+                <li>Chinese</li>
+                <li>English</li>
+                <li>Malay</li>
+              </ul>
+            </div>
+            <div>
+              <p><strong>Databases</strong></p>
+              <ul>
+                <li>MySQL</li>
+                <li>Supabase</li>
+                <li>MongoDB</li>
+                <li>PostgreSQL</li>
+              </ul>
+            </div>
+            <div>
+              <p><strong>DevOps & Version Control</strong></p>
+              <ul>
+                <li>Git</li>
+                <li>GitHub</li>
+                <li>Continuous Integration Workflows</li>
+              </ul>
+            </div>
+            <div>
+              <p><strong>Cloud & DevOps Technologies</strong></p>
+              <ul>
+                <li>Docker</li>
+                <li>Google Cloud Platform</li>
+                <li>Git</li>
+                <li>Github Actions</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section>
+          <h2>PROJECTS</h2>
+          <div class="project-item">
+            <p>
+              <strong
+                >ecoRojak, Champion Project for Hackathon X UMPSA 2024</strong
+              >
+            </p>
+            <p>10/2024 – 11/2024</p>
+            <ul>
+              <li>
+                Designed and developed a full-stack AI-powered mobile app using
+                React Native and Supabase, enabling a seamless user experience
+                with real-time geolocation tracking and gamified eco-lifestyle
+                features
+              </li>
+              <li>
+                Integrated machine learning models (via OpenAI and Google Vision
+                API) for waste identification and carbon footprint analysis,
+                improving user engagement and environmental awareness
+              </li>
+            </ul>
+          </div>
+          <div class="project-item">
+            <p>
+              <strong
+                >LetItGrow, 5th Place Project for Varsity Hackathon 2024</strong
+              >
+            </p>
+            <p>02/2024 – 04/2024</p>
+            <ul>
+              <li>
+                Led the full-stack development of a web-based agricultural
+                platform using React and Flask, enabling real-time data analysis
+                and user interactions
+              </li>
+              <li>
+                Developed a machine learning-powered AI chatbot to assist
+                farmers with crop management and disease detection using
+                advanced NLP algorithms and trained models
+              </li>
+              <li>
+                Designed and integrated machine learning systems for crop yield
+                prediction and plant disease detection, improving
+                decision-making accuracy and supporting data-driven farming
+              </li>
+            </ul>
+          </div>
+        </section>
+
+        <section>
+          <h2>CERTIFICATES</h2>
+          <ul>
+            <li>AI-900: Microsoft Azure AI Fundamentals</li>
+          </ul>
+        </section>
+      </main>
+
+      <footer>
+        <p>
+          Powered by
+          <a href="https://github.com/PaddlePaddle/PaddleOCR" target="_blank"
+            >PaddleOCR-VL</a
+          >
+          and <a href="https://huggingface.co/BAIDU" target="_blank">ERNIE</a>
+        </p>
+      </footer>
+    </div>
+  </body>
+</html>
